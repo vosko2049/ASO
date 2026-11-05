@@ -19,8 +19,8 @@ debe rechazar la conexion por la configuracion antes dada
 -ssh bosco@192.168.88.132
 de entrar sin la contraseña 
 
-3- ![imagen del paso 3](ASO/ut1/imagenes/paso3.png)
+3- ![imagen del paso 3](imagenes/paso3.png)
 
-4- ![imagen del paso 4](ASO/ut1/imagenes/paso4.png)
+4- ![imagen del paso 4](imagenes/paso4.png)
 
 5- La autenticación por clave elimina por completo los ataques de fuerza bruta y el riesgo de contraseñas débiles o reutilizadas en infraestructuras masivas. Al apoyarse en criptografía asimétrica, evita que las credenciales viajen por la red y simplifica la revocación de accesos individuales. Así, cada servidor permanece blindado sin la vulnerabilidad humana de recordar o compartir contraseñas.
