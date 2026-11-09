@@ -59,3 +59,11 @@ agrega de forma segura un usuario al grupo de escritorios remotos
  4-
 
  5- Usaría RDP cuando necesito una interfaz gráfica para manejar aplicaciones visuales o administrar escritorios de forma intuitiva. En cambio, elegiría SSH para la gestión rápida, segura y automatizada de servidores por consola, ya que apenas consume recursos y minimiza la exposición en red.
+
+ ## Actividad 3
+ debido a la falta de tiempo y que las practicas anteriores no han dado el resultado esperado entrego la actividad 3 vacia con solo la teoria
+ 
+ 1-En esta práctica se aplica el principio de mínimo privilegio otorgando a cada cuenta y servicio solo los permisos indispensables para reducir el impacto ante posibles intrusiones. Para ello, se restringe el acceso por SSH tanto en Linux como en Windows mediante la directiva AllowGroups, y se limita el escritorio remoto utilizando el grupo tsusers en xRDP y el SID S-1-5-32-555 en Windows. Finalmente, dado que un panel de administración web como Webmin otorga control total y no debe exponerse directamente a la red para evitar ataques, se bloquea su puerto en el cortafuegos y se accede a él mediante un túnel SSH (-L), que cifra y redirige un puerto local del cliente hacia el servicio interno del servidor.
+ 2-
+ 3-
+ 4-
