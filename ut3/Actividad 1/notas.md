@@ -150,14 +150,17 @@ TTL        : 5
 Section    : Answer
 IP4Address : 2.19.221.196
 ```
-## Comprobaciones ej 5
 
+## Comprobaciones ej 5
+```
  New-ADUser -Name "Prueba BPS" -SamAccountName "prueba" -AccountPassword (Read-Host -AsSecureString "Contraseña") -Enabled $true
 Contraseña: ********* (usuario@1)
-
+```
+```
 whoami
 bps\prueba
-
+```
+```
 whoami /groups
 INFORMACIÓN DE GRUPO
 --------------------
@@ -173,10 +176,12 @@ NT AUTHORITY\Esta compañía                          Grupo conocido S-1-5-15   
 LOCAL                                               Grupo conocido S-1-2-0      Grupo obligatorio, Habilitado de manera predeterminada, Grupo habilitado
 Identidad afirmada de la autoridad de autenticación Grupo conocido S-1-18-1     Grupo obligatorio, Habilitado de manera predeterminada, Grupo habilitado
 Etiqueta obligatoria\Nivel obligatorio medio        Etiqueta       S-1-16-8192  
-
+```
+```
 echo $env:LOGONSERVER
 \\SRV-BPS-DC01
-
+```
+```
 nltest /dsgetdc:bps.internal
  DC: \\SRV-BPS-DC01.bps.internal
       Dirección: \\192.168.154.10
@@ -187,6 +192,8 @@ nltest /dsgetdc:bps.internal
 Nuestro nombre de sitio: Default-First-Site-Name
         Marcas: PDC GC DS LDAP KDC TIMESERV GTIMESERV WRITABLE DNS_DC DNS_DOMAIN DNS_FOREST CLOSE_SITE FULL_SECRET WS DS_8 DS_9 DS_10 LISTA DE CLAVES DS_13
 El comando se completó correctamente
-
+```
+```
 Test-ComputerSecureChannel
 True
+```
