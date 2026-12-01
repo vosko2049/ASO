@@ -18,17 +18,19 @@ DNSRoot      NetBIOSName        DomainMode
 -------      -----------        ----------
 bps.internal BPS         Windows2025Domain
 ```
-
+```
 Get-ADForest | Select-Object Name, ForestMode
 Name                ForestMode
 ----                ----------
 bps.internal Windows2025Forest
-
+```
+```
 Get-ADDomainController | Select-Object Name, IPv4Address, IsGlobalCatalog
 Name         IPv4Address    IsGlobalCatalog
 ----         -----------    ---------------
 SRV-BPS-DC01 192.168.154.10            True
-
+```
+```
 nslookup -type=SRV _ldap._tcp.dc._msdcs.bps.internal
 Servidor:  UnKnown
 Address:  ::1
@@ -39,7 +41,8 @@ _ldap._tcp.dc._msdcs.bps.internal       SRV service location:
           port           = 389
           svr hostname   = srv-bps-dc01.bps.internal
 srv-bps-dc01.bps.internal       internet address = 192.168.154.10
-
+```
+```
 net share
 Nombre       Recurso                         Descripción
 
@@ -105,8 +108,10 @@ dcdiag /q
             Cadena de eventos:
             La actualización de arranque seguro no pudo actualizar SBAT con el error El arranque seguro no está habilitado en esta máquina.. Para más información, consulta https://go.microsoft.com/fwlink/?linkid=2169931
          ......................... SRV-BPS-DC01 no superó la prueba SystemLog
+```
 
 ## Reenviador DNS
+```
 Add-DnsServerForwarder -IPAddress 192.168.154.2
 
 Get-DnsServerForwarder
@@ -115,7 +120,8 @@ Timeout(s)         : 3
 EnableReordering   : True
 IPAddress          : 192.168.154.2
 ReorderedIPAddress : 192.168.154.2
-
+```
+```
 Resolve-DnsName www.microsoft.com
 
 Name                           Type   TTL   Section    NameHost
@@ -143,7 +149,7 @@ QueryType  : A
 TTL        : 5
 Section    : Answer
 IP4Address : 2.19.221.196
-
+```
 ## Comprobaciones ej 5
 
  New-ADUser -Name "Prueba BPS" -SamAccountName "prueba" -AccountPassword (Read-Host -AsSecureString "Contraseña") -Enabled $true
