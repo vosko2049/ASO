@@ -12,11 +12,12 @@
 | IP del cliente | 192.168.154.20 |
 
 ## Comprobaciones ej 3
-
+```
 Get-ADDomain | Select-Object DNSRoot, NetBIOSName, DomainMode
 DNSRoot      NetBIOSName        DomainMode
 -------      -----------        ----------
 bps.internal BPS         Windows2025Domain
+```
 
 Get-ADForest | Select-Object Name, ForestMode
 Name                ForestMode
